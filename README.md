@@ -27,3 +27,7 @@ Quick Clear uses Chromium's `browsingData` API locally. It does not send browsin
 
 ## Release
 The repository root is the extension source. Releases should be tagged from the version in `manifest.json`.
+
+## Latest Update
+
+Continuously improving my technical projects, documentation, and open-source contributions.
